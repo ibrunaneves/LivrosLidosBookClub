@@ -90,13 +90,18 @@ Casos não previstos neste regulamento serão analisados e decididos pela admini
 
 | Mês | Livro | Autor |
 |:----|:------|:------|
-| *Julho* | **O Silêncio da Casa Fria** | Laura Purcell |
-| *Junho* | **Assombrações do Recife Velho** | Gilberto Freyre |
-| *Maio* | **Um Verão Italiano** | Rebecca Serle |
-| *Abril* | **Dom Casmurro** | Machado de Asssis |
-| *Março* | **Mulher em Queda** | Colleen Hoover |
-| *Fevereiro* | **O namorado** | Freida McFadden |
 | *Janeiro* | **Coraline** | Neil Gaiman |
+| *Fevereiro* | **O Namorado** | Freida McFadden |
+| *Março* | **Mulher em Queda** | Colleen Hoover |
+| *Abril* | **Dom Casmurro** | Machado de Assis |
+| *Maio* | **Um Verão Italiano** | Rebecca Serle |
+| *Junho* | **Assombrações do Recife Velho** | Gilberto Freyre |
+| *Julho* | **O Silêncio da Casa Fria** | Laura Purcell |
+| *Agosto* | **Como Arruinar um Casamento** | Alison Espach |
+| *Setembro* | **A Hora da Estrela** | Clarice Lispector |
+| *Outubro* | **O Fantasma da Ópera** | Gaston Leroux |
+| *Novembro* | **Quando* | Carla Madeira |
+| *Dezembro* | **O Natal de Poirot** | Agatha Christie | |
 
 ---
 
