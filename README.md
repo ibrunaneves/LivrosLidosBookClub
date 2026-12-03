@@ -100,7 +100,7 @@ Casos não previstos neste regulamento serão analisados e decididos pela admini
 | *Agosto* | **Como Arruinar um Casamento** | Alison Espach |
 | *Setembro* | **A Hora da Estrela** | Clarice Lispector |
 | *Outubro* | **O Fantasma da Ópera** | Gaston Leroux |
-| *Novembro* | **Quando* | Carla Madeira |
+| *Novembro* | **Quando** | Carla Madeira |
 | *Dezembro* | **O Natal de Poirot** | Agatha Christie | |
 
 ---
